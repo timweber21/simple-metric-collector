@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simple-metric-collector"
+version = "0.2.9"
+description = "Lightweight Python CLI utility (32b212) for metric collector with clean stdout formatting."
+authors = [{ name = "timweber21" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+metric-collector = "metric_collector.cli:main"
