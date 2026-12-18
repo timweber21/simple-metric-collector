@@ -1,0 +1,12 @@
+# timweber21 local ignores (32b212)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+coverage.xml
+*.log
